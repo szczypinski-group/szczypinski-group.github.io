@@ -67,6 +67,20 @@ Ethan became a member of the Szczypiński group in October 2026, after graduatin
 In terms of research interests, Ethan is passionate about dynamic covalent chemistry, data analysis, and fluorescence, as well as host-guest chemistry and automation. He also enjoys walking, reading, and playing guitar.
 
 </div>
+
+<div class="member-card" markdown>
+
+![Oscar de Vince](../assets/people/ODV.jpg){ .member-photo }
+
+### Oscar de Vince
+
+*Master of Chemistry (2025)*
+  
+Oscar joined the group in 2026 after completing his MChem in Durham. His master's project, which took place in École Centrale de Lyon under the supervision of Dr Christelle Yeromohanos, focussed on computationally investigating properties which lead to binding in β-cylodextrin complexes. Following the completion of his masters, he continued in the same group investigating specific ion effects on surfaces. 
+
+His interests include classical molecular simulation, supramolecular chemistry and chemical automations. In his free time, he enjoys playing squash, walking and travelling.
+
+</div>
   
 ## Masters Students
 
@@ -81,7 +95,6 @@ Before joining the group, Josh completed a summer internship with Prof. AnnMarie
 Aside from his studies, Josh holds a Diploma in Violin Performance and can often be found performing with a number of University Orchestral ensembles.
 
 </div>
-
 
 <div class="member-card" markdown>
 
