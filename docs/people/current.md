@@ -56,15 +56,45 @@ His research interests lie in automation of chemical processes (robots!) as well
 
 <div class="member-card" markdown>
 
+![Ethan Denis](../assets/people/EJD.jpg){ .member-photo }
+
+### Ethan Denis
+
+*Master of Chemistry (2026)*
+
+Ethan became a member of the Szczypiński group in October 2026, after graduating with an MChem degree from Durham University in July 2026. His master's project focused on the synthesis of fluorescent BODIPY based linkers for covalent organic cages, in the group of Professor Florian Beuerle at the Universität Tübingen in Baden-Württemberg, Germany. 
+
+In terms of research interests, Ethan is passionate about dynamic covalent chemistry, data analysis, and fluorescence, as well as host-guest chemistry and automation. He also enjoys walking, reading, and playing guitar.
+
+</div>
+
+<div class="member-card" markdown>
+
 ![Oscar de Vince](../assets/people/ODV.jpg){ .member-photo }
 
+### Oscar de Vince
+
+*Master of Chemistry (2025)*
+  
 Oscar joined the group in 2026 after completing his MChem in Durham. His master's project, which took place in École Centrale de Lyon under the supervision of Dr Christelle Yeromohanos, focussed on computationally investigating properties which lead to binding in β-cylodextrin complexes. Following the completion of his masters, he continued in the same group investigating specific ion effects on surfaces. 
 
 His interests include classical molecular simulation, supramolecular chemistry and chemical automations. In his free time, he enjoys playing squash, walking and travelling.
 
 </div>
+  
+## Masters Students
 
-## Visiting students
+<div class="member-card" markdown>
+
+### Joshua Evett
+
+Josh is an MChem student in his final year at Durham University and is currently completing his Masters project with the Szczypiński group. His work is focussed on automating the process of heteroleptic cage discovery and characterisation, in conjunction with members of the Andrews Group (Durham).
+
+Before joining the group, Josh completed a summer internship with Prof. AnnMarie O’Donoghue, working on N-Heterocyclic Carbene (NHC) organocatalysis in sustainable solvents. This work was funded by the Timpson Opportunities Fund and explored the use of Structured Ternary Fluids as an alternative solvent media for NHC catalysed reactions.
+
+Aside from his studies, Josh holds a Diploma in Violin Performance and can often be found performing with a number of University Orchestral ensembles.
+
+</div>
 
 <div class="member-card" markdown>
 
@@ -75,6 +105,8 @@ His interests include classical molecular simulation, supramolecular chemistry a
 Ryan Thorpe is an incoming 4th-year MChem student at Durham University. Currently, he is conducting research in the Szczypiński group as a summer placement student, funded by The Royal Society. His project focuses on automating the synthesis and analysis of chemical receptors using high-throughput and machine-learning techniques to accelerate chemical discovery. In his spare time, he enjoys playing badminton, going on runs or walks in nature, and weightlifting.
 
 </div>
+
+## Visiting students
 
 <div class="member-card" markdown>
 
