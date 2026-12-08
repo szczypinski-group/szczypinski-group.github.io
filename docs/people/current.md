@@ -104,3 +104,17 @@ Ryan Thorpe is an incoming 4th-year MChem student at Durham University. Currentl
 Lu Wang is a visiting undergraduate student from The Hong Kong Polytechnic University, currently undertaking a research project in the Szczypiński group. Her project focuses on developing fluorescent sensor arrays based on boronic acid-functionalised fluorophores for the recognition and classification of flavonoids and other polyphenolic compounds, starting with the discrimination of flavonoids in red wine. In her free time, she enjoys playing mahjong, listening to rap music, watching TV shows, and video gaming.
 
 </div>
+
+## Visiting researchers
+
+<div class="member-card" markdown>
+
+![Ennio](../assets/people/EL.jpg){ .member-photo }
+
+### Ennio Lavagnini
+
+Ennio joins the Szczypiński Group as a visiting researcher, bringing experience across synthetic chemistry, molecular modelling, machine learning and biotechnology. He completed his PhD in Chemistry at the University of Cambridge, developing computational approaches to surfactant self-assembly, before joining the STFC Hartree Centre to work on projects with industrial partners. Most recently, at Nanovery, he led the development of DNA nanotechnology-based assays for RNA detection. His interests lie in connecting experimental chemistry with computational tools to understand complex molecular behaviour and guide research decisions.
+
+Outside research, Ennio enjoys tinkering with Linux, persuading networks to behave, convincing drones to stay airborne, giving 3D printers more second chances than they deserve and finding security flaws before someone less friendly does. He also enjoys running, cycling, swimming, climbing, skiing and judo, fuelled by an increasingly questionable faith in his physical capabilities.
+
+</div>
